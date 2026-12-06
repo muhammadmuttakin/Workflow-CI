@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/MLProject/../mlruns/616441527154150315/e3135952c74a42e490c78e3c2db7f507/artifacts
+end_time: 1796585555126
+entry_point_name: ''
+experiment_id: '616441527154150315'
+lifecycle_stage: active
+run_id: e3135952c74a42e490c78e3c2db7f507
+run_name: MLProject_Training
+run_uuid: e3135952c74a42e490c78e3c2db7f507
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796585552847
+status: 3
+tags: []
+user_id: runner
